@@ -21,3 +21,7 @@
 ### Remember the nonsensical orders from before: Who would have to intercept them if the browser cannot do it?
 
 - The back end needs to check the values it receives.
+
+### Send a name containing an umlaut and a space using GET, for example, "Müller Lüdenscheid". How does it appear in the browser's address bar, and why?
+- In the browser's address bar, it is displayed as "Müller+Lüdenscheid".
+
