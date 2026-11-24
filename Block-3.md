@@ -9,7 +9,7 @@
 - One advantage is that the browser will still display the content even if there is an error in the code, unlike C++
 - One disadvantage is that the browser does not necessarily indicate when something is wrong.
 
-## Which nonsensical order does it still allow? Collect at least two examples.
+## Which nonsensical order does it still allow? Collect at least two examples
 
 - It allows the delivery date to be before the order date.
 - You can use a number as a name.

@@ -35,6 +35,6 @@
 - **Program Storage (Flash Memory)**: Stores your program (code), even when the board is switched off.
 - **Dynamic Memory (SRAM)**: Stores temporary data while the program is running, such as variables and calculations. Its contents are lost when the power is switched off.
 
-## If a program cannot be uploaded, there can be two very different causes. Create two errors: one in the code and one in the connection. Write down the error message (exact wording) and explain how you can tell from the message where the cause of the problem lies. 
+## If a program cannot be uploaded, there can be two very different causes. Create two errors: one in the code and one in the connection. Write down the error message (exact wording) and explain how you can tell from the message where the cause of the problem lies
 
 - At the time of writing this, there was no Arduino available for testing.
