@@ -1,4 +1,4 @@
-# Answers to the Questions We Got for Block 2 in Class
+# Answers to the questions we got for Block 2 in class
 
 ## The USB Port: What goes through this single cable?
 

@@ -1,4 +1,4 @@
-# Answers to the Questions We Got for Block 3 in Class
+# Answers to the questions we got for Block 3 in class
 
 ## What happens when you write a closing tag incorrectly, for example, when two tags overlap?
 
