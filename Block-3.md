@@ -17,6 +17,7 @@
 ## A form can send its data in two ways: using GET or POST. Submit your order using both methods. What do you see in the browser's address bar in each case? Which of the two methods is more suitable for an order containing a name and address, and why?
 
 - WIP
+<!-- Can someone add this -->
 
 ## What would need to be in place for the data to arrive somewhere? Which attribute in the form determines where the data is sent?
 
